@@ -11,6 +11,8 @@
 .project-image img{height:auto;object-fit:contain}
 .portrait img{height:auto;aspect-ratio:1;object-fit:cover}
 .project-lime .project-image{background:#c8e64b}
+.contact>a svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2.25;stroke-linecap:square;stroke-linejoin:miter;transition:transform .25s}
+.contact>a:hover svg{transform:rotate(45deg)}
 
 @media(max-width:800px){
   html,body{max-width:100%;overflow-x:hidden}
