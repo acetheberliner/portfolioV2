@@ -4,8 +4,8 @@ const nav=document.querySelector('#nav');
 const progress=document.querySelector('.progress span');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-function closeMenu(){menu.setAttribute('aria-expanded','false');nav.classList.remove('open');document.body.classList.remove('menu-open')}
-menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open);document.body.classList.toggle('menu-open',open)});
+function closeMenu(){menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Apri menu');nav.classList.remove('open');document.body.classList.remove('menu-open')}
+menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Chiudi menu':'Apri menu');nav.classList.toggle('open',open);document.body.classList.toggle('menu-open',open)});
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
 document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu()});
 
